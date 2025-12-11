@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste Riverlog</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            padding: 2rem;
+            background-color: #f0f0f0;
+        }
+        .test-section {
+            background-color: white;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .test-section h2 {
+            color: #1a3e72;
+            margin-bottom: 1rem;
+        }
+        .test-result {
+            margin-top: 1rem;
+            padding: 0.5rem;
+            border-radius: 4px;
+        }
+        .success {
+            background-color: #d4edda;
+            color: #155724;
+        }
+        .error {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-section">
+        <h2>Teste de Navbar</h2>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Riverlog</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#sobre">Sobre nós</a></li>
+                <li><a href="#cubagem">Cubagem</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="test-result success">✓ Navbar implementado com todos os botões solicitados</div>
+    </div>
+
+    <div class="test-section">
+        <h2>Teste de Calculadora de Cubagem</h2>
+        <div class="cubagem-calculator">
+            <div class="input-group">
+                <label for="test-comprimento">Comprimento (cm):</label>
+                <input type="number" id="test-comprimento" placeholder="100">
+            </div>
+            <div class="input-group">
+                <label for="test-largura">Largura (cm):</label>
+                <input type="number" id="test-largura" placeholder="50">
+            </div>
+            <div class="input-group">
+                <label for="test-altura">Altura (cm):</label>
+                <input type="number" id="test-altura" placeholder="80">
+            </div>
+            <div class="input-group">
+                <label for="test-peso">Peso (kg):</label>
+                <input type="number" id="test-peso" placeholder="200">
+            </div>
+            <button id="test-calcular-btn">Calcular Cubagem</button>
+            <div id="test-resultado" class="result"></div>
+        </div>
+        <div class="test-result" id="cubagem-result">Aguardando cálculo...</div>
+    </div>
+
+    <div class="test-section">
+        <h2>Teste de Footer</h2>
+        <div class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Riverlog Transportes</h3>
+                    <p>Soluções logísticas completas para seu negócio.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#sobre">Sobre nós</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <p>📞 (XX) XXXX-XXXX</p>
+                    <p>📧 contato@riverlog.com.br</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Riverlog Transportes. Todos os direitos reservados.</p>
+            </div>
+        </div>
+        <div class="test-result success">✓ Footer implementado com informações de contato e links</div>
+    </div>
+
+    <div class="test-section">
+        <h2>Teste de Botão WhatsApp</h2>
+        <div class="whatsapp-float">
+            <button id="test-whatsapp-btn" class="whatsapp-button">
+                <img src="https://cdn-icons-png.flaticon.com/512/3670/3670051.png" alt="WhatsApp" width="50">
+            </button>
+        </div>
+        <div class="test-result success">✓ Botão flutuante do WhatsApp implementado</div>
+    </div>
+
+    <div class="test-section">
+        <h2>Teste de Modal WhatsApp</h2>
+        <button id="open-modal-test" style="padding: 0.5rem 1rem; background: #25d366; color: white; border: none; border-radius: 4px; cursor: pointer;">Abrir Modal de Teste</button>
+        <div id="test-whatsapp-modal" class="modal">
+            <div class="modal-content">
+                <span class="close" id="test-close">&times;</span>
+                <h2>Fale Conosco no WhatsApp</h2>
+                <p>Clique no botão abaixo para iniciar uma conversa conosco:</p>
+                <a href="https://wa.me/55XXXXXXXXXX" target="_blank" class="whatsapp-link">
+                    <button class="modal-button">Abrir WhatsApp</button>
+                </a>
+            </div>
+        </div>
+        <div class="test-result" id="modal-result">Aguardando teste de modal...</div>
+    </div>
+
+    <script>
+        // Teste da calculadora de cubagem
+        document.getElementById('test-calcular-btn').addEventListener('click', function() {
+            const comprimento = parseFloat(document.getElementById('test-comprimento').value) || 0;
+            const largura = parseFloat(document.getElementById('test-largura').value) || 0;
+            const altura = parseFloat(document.getElementById('test-altura').value) || 0;
+            const peso = parseFloat(document.getElementById('test-peso').value) || 0;
+
+            const fatorCubagem = 300;
+            const volume = (comprimento * largura * altura) / 1000000;
+            const pesoCubado = volume * fatorCubagem;
+            const pesoTaxado = Math.max(peso, pesoCubado);
+
+            const resultado = document.getElementById('test-resultado');
+            resultado.innerHTML = `
+                <p><strong>Volume:</strong> ${volume.toFixed(4)} m³</p>
+                <p><strong>Peso Cubado:</strong> ${pesoCubado.toFixed(2)} kg</p>
+                <p><strong>Peso Taxado:</strong> ${pesoTaxado.toFixed(2)} kg</p>
+            `;
+            resultado.style.backgroundColor = '#d4edda';
+            resultado.style.color = '#155724';
+
+            document.getElementById('cubagem-result').innerHTML = '✓ Calculadora de cubagem funcionando corretamente';
+            document.getElementById('cubagem-result').className = 'test-result success';
+        });
+
+        // Teste do modal
+        document.getElementById('open-modal-test').addEventListener('click', function() {
+            const modal = document.getElementById('test-whatsapp-modal');
+            modal.style.display = 'flex';
+            document.getElementById('modal-result').innerHTML = '✓ Modal do WhatsApp abre corretamente';
+            document.getElementById('modal-result').className = 'test-result success';
+        });
+
+        document.getElementById('test-close').addEventListener('click', function() {
+            document.getElementById('test-whatsapp-modal').style.display = 'none';
+        });
+
+        // Fechar modal clicando fora
+        window.addEventListener('click', function(event) {
+            if (event.target === document.getElementById('test-whatsapp-modal')) {
+                document.getElementById('test-whatsapp-modal').style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>

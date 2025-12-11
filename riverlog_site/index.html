@@ -1,0 +1,213 @@
+1 <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riverlog Transportes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="imagens site/logo_preto-removebg-preview.png" alt="Riverlog Transportes">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre-nos">Quem somos</a></li>
+                <li><a href="#diferenciais">Fazer cotação</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#sobre">Sobre nós</a></li>
+                <li><a href="#cubagem">Cubagem</a></li>
+            </ul>
+        </nav>
+    </header>
+            <div class="transporte-container">
+                <img src="imagens site/AdobeStock_457515373.jpeg" alt="Transporte Riverlog" class="imagem-transporte">
+            </div>
+
+    <div class="main-content">
+
+            <section id="inicio" class="section">
+                <h2>Bem-vindo à Riverlog</h2>
+                <p>Soluções completas em transporte de cargas para todo o Brasil.</p>
+
+                <div class="service-types-grid">
+                    <div class="service-type-box">
+                        <img src="imagens site/AdobeStock_457515373.jpeg" alt="Transporte Exclusivo">
+                        <h3>Dedicado</h3>
+                        <p>Serviço dedicado exclusivamente para suas cargas, com veículos exclusivos e roteiros personalizados.</p>
+                    </div>
+                    <div class="service-type-box">
+                        <img src="imagens site/aiease_1765387520490.jpg" alt="Fracionado">
+                        <h3>Fracionado</h3>
+                        <p>Solução econômica para cargas menores, compartilhando espaço com outros clientes para reduzir custos.</p>
+                    </div>
+                    <div class="service-type-box">
+                        <img src="imagens site/aiease_1765387547306.jpg" alt="Transporte de Mudanças">
+                        <h3>Mudança</h3>
+                        <p>Serviço especializado para mudanças residenciais e comerciais, com cuidado e segurança para seus pertences.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sobre-nos" class="section">
+                <div class="sobre-nos-container">
+                    <div class="sobre-nos-texto">
+                        <h2>Quem Somos</h2>
+                        <p>Na Riverlog Transportes, nossa missão é fornecer soluções logísticas confiáveis e de alta qualidade para nossos clientes em todo o Brasil.</p>
+                        <p>Somos uma operadora logística reconhecida no mercado, oferecendo uma ampla variedade de serviços de transporte e distribuição, atendendo a todos os tipos de cargas com excelência e profissionalismo.</p>
+
+                        <p>Nosso compromisso é ser referência no setor de transporte de cargas e encomendas expressas, cobrindo todas as regiões do país com eficiência e pontualidade.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="diferenciais" class="section">
+                <div class="diferenciais-container">
+                    <div class="diferenciais-texto">
+                        <h2>Faça sua cotação</h2>
+                        <form id="cotacao-form" class="cotacao-form">
+                            <fieldset class="form-section">
+                                <legend>Dados da Carga</legend>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="origem">Origem *</label>
+                                        <input type="text" id="origem" name="origem" placeholder="Qual a cidade de origem?" required autocomplete="off">
+                                        <div class="suggestions" id="origem-suggestions"></div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="destino">Destino *</label>
+                                        <input type="text" id="destino" name="destino" placeholder="Qual a cidade de destino?" required autocomplete="off">
+                                        <div class="suggestions" id="destino-suggestions"></div>
+                                    </div>
+                                    <div class="form-group full-width">
+                                        <label for="observacoes">Observações *</label>
+                                        <textarea id="observacoes" name="observacoes" placeholder="Ex. 02 mesas (90x90x50cm)" required></textarea>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="peso">Peso (kg)</label>
+                                        <input type="text" id="peso" name="peso" placeholder="">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="valor-nf">Valor da NF</label>
+                                        <input type="text" id="valor-nf" name="valor-nf" placeholder="R$ 0,00">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="numero-itens">Número de itens</label>
+                                        <input type="number" id="numero-itens" name="numero-itens" placeholder="Número de itens" min="0">
+                                    </div>
+                                </div>
+                            </fieldset>
+                            <fieldset class="form-section">
+                                <legend>Meus Dados</legend>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="nome">Nome *</label>
+                                        <input type="text" id="nome" name="nome" placeholder="Nome" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="whatsapp">WhatsApp *</label>
+                                        <input type="tel" id="whatsapp" name="whatsapp" placeholder="(11) 91234-5678" maxlength="15" required>
+                                    </div>
+                                </div>
+                            </fieldset>
+                            <button type="submit" id="submit-btn" class="submit-btn" disabled><strong>Solicitar Cotação</strong></button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <section id="servicos" class="section">
+                <h2>Nossos Serviços</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Transporte Rodoviário</h3>
+                        <p>Entregas rápidas e seguras em todo território nacional.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Logística Integrada</h3>
+                        <p>Soluções personalizadas para sua cadeia de suprimentos.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Armazenagem</h3>
+                        <p>Espaço seguro para seus produtos com controle de estoque.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sobre" class="section">
+                <h2>Sobre Nós</h2>
+                <p>A Riverlog Transportes é uma empresa especializada em soluções logísticas completas, com anos de experiência no mercado de transporte de cargas.</p>
+                <p>Nosso compromisso é oferecer serviços de qualidade, pontualidade e segurança para nossos clientes.</p>
+            </section>
+
+            <section id="cubagem" class="section">
+                <h2>Calculadora de Cubagem</h2>
+                <div class="cubagem-calculator">
+                    <div class="lines-container" id="lines-container">
+                        <div class="line">
+                            <div class="input-group">
+                                <label for="numero-itens-1">Número de itens</label>
+                                <input type="number" id="numero-itens-1" placeholder="0" min="0">
+                            </div>
+                            <div class="input-group">
+                                <label for="comprimento-1">Comprimento (cm)</label>
+                                <input type="number" id="comprimento-1" placeholder="0">
+                            </div>
+                            <div class="input-group">
+                                <label for="largura-1">Largura (cm)</label>
+                                <input type="number" id="largura-1" placeholder="0">
+                            </div>
+                            <div class="input-group">
+                                <label for="altura-1">Altura (cm)</label>
+                                <input type="number" id="altura-1" placeholder="0">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="buttons-container">
+                        <div class="left-buttons">
+                            <button id="adicionar-linha-btn" class="submit-btn"><strong>Adicionar linha</strong></button>
+                            <button id="calcular-btn" class="submit-btn"><strong>Calcular Cubagem</strong></button>
+                        </div>
+                        <span id="volume-total" class="volume-total"></span>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <div class="footer-content">
+                    <div class="social-links">
+                        <div class="instagram-link">
+                            <a href="https://instagram.com/riverlog.oficial" target="_blank">
+                                <img src="imagens site/instagram-logo.png" alt="Instagram" width="30">
+                                @riverlog.oficial
+                            </a>
+                        </div>
+                        <div class="whatsapp-info">
+                            <img src="imagens site/whatsapp.png" alt="WhatsApp" width="30">
+                            (11) 98733-7912 | (11) 9 4085-5593 | comercial@riverlog.com.br
+                        </div>
+                    </div>
+                    <div class="contact-info">
+                        <p>Rua Soldado José Rufino Costa, 213 - Parque Novo Mundo, São Paulo - SP, 02144-020</p>
+                    </div>
+                    <div class="copyright">
+                        <p>&copy; 2025 Riverlog Transportes. Todos os direitos reservados.</p>
+                    </div>
+                </div>
+            </footer>
+
+         </div>
+
+    <div class="whatsapp-float">
+        <button id="whatsapp-btn" class="whatsapp-button">
+            <img src="imagens site/whatsapp.png" alt="WhatsApp" width="50">
+
+        </button>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
